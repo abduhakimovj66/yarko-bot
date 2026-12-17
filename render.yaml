@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: yarko-market-bot
+    runtime: python
+    plan: free
+    buildCommand: "echo ok"
+    startCommand: "python bot_web.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: YARKO_SITE
+        value: "https://yarkomarket.pythonanywhere.com"
+      - key: TELEGRAM_TOKEN
+        sync: false
